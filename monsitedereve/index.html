@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<title>Mon site de rêve</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+
+function afficherPage(page){
+
+document.getElementById("accueil").style.display="none";
+document.getElementById("art").style.display="none";
+document.getElementById("vie").style.display="none";
+document.getElementById("philosophie").style.display="none";
+
+document.getElementById(page).style.display="block";
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div id="entete-de-page">
+<p>Mon site de rêve</p>
+</div>
+
+<table id="bloc-menu" border="1">
+<tr>
+
+<th><a href="#" onclick="afficherPage('accueil')">Accueil</a></th>
+
+<th><a href="#" onclick="afficherPage('art')">Mon art</a></th>
+
+<th><a href="#" onclick="afficherPage('vie')">Ma vie</a></th>
+
+<th><a href="#" onclick="afficherPage('philosophie')">Ma philosophie</a></th>
+
+</tr>
+</table>
+
+<hr>
+
+<!-- ACCUEIL -->
+
+<div id="accueil">
+
+<h1>About me</h1>
+
+<p>
+Penser autrement : ma vie, mon art, ma philosophie
+</p>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Coco Chanel Magazine</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:linear-gradient(135deg,#ffb6f9,#a5f3ff,#fff0a5);
+text-align:center;
+}
+
+/* menu */
+nav{
+background:black;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff66cc;
+}
+
+/* titre */
+
+h1{
+font-size:60px;
+margin-top:40px;
+letter-spacing:5px;
+color:#222;
+}
+
+h2{
+font-style:italic;
+color:#444;
+}
+
+/* cartes */
+
+.container{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:60px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:30px;
+width:250px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.1) rotate(-2deg);
+background:#fff7fb;
+}
+
+.card h3{
+color:#ff3ca6;
+}
+
+footer{
+margin-top:80px;
+padding:20px;
+font-size:14px;
+color:#333;
+}
+
+</style>
+
+</head>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ERA 2026</title>
+
+<style>
+/* COULEURS ET TYPO */
+:root {
+    --beige: #C7B7A3;
+    --bordeaux: #6D2932;
+    --titre-rouge: red;
+}
+
+* { box-sizing: border-box; margin:0; padding:0; }
+
+body {
+    font-family: "Georgia", serif;
+    background: var(--beige);
+    color: var(--bordeaux);
+}
+
+/* HERO FULL SCREEN */
+.hero {
+    position: relative;
+    height: 100vh;
+    background-color: #ddd; /* placeholder gris clair pour ton image */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero::after {
+    content:'';
+    position:absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 90px;
+    color: var(--titre-rouge);
+    letter-spacing: 8px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 10%;
+}
+
+section h2 {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.text-section {
+    max-width: 800px;
+    margin: 0 auto 60px auto;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* GRILLE STYLE MAGAZINE */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.grid .placeholder {
+    width: 100%;
+    height: 250px;
+    background-color: #eee; /* gris clair pour remplacer image */
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    font-size: 18px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.grid .placeholder:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* FOOTER */
+footer {
+    background: var(--bordeaux);
+    color: var(--beige);
+    text-align: center;
+    padding: 40px;
+    font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>ERA 2026</h1>
+        <p>"I'm not interested in being perfect.<br>
+        I am not a symbol, not a face of the era, not a doll.<br>
+        I am the signal."</p>
+    </div>
+</div>
+
+<!-- ABOUT ME -->
+<section>
+    <h2>About Me</h2>
+    <div class="text-section">
+        Welcome to ERA 2026.<br>
+        A space inspired by fashion, attitude and individuality.<br>
+        This site explores the modern aesthetic of elegance, minimalism and bold expression.
+    </div>
+</section>
+
+<!-- HELLO PEOPLE -->
+<section>
+    <h2>Hello People</h2>
+    <div class="bazar">
+     <img src="swag.png" width="500" class="arrondie">
+	 
+	    <img src="kylie.jpg"  width="400" class="arrondie">
+		
+		 <img src="gucci.jpg" width="400" class="arrondie">
+		  <img src="augen.jpg" width="1000" class="arrondie">
+    </div>
+</section>
+
+<!-- MOOD & VISION -->
+<section>
+    <h2>Mood & Vision</h2>
+    <div class="bazar">
+       <img src="défilé.webp" width="800" class="arrondie">
+	   
+	    <img src="fashion.webp"  width="900" class="arrondie">
+		
+		 <img src="designer.png" width="700" class="arrondie">
+		 
+		  <img src="mannequin.webp" width="1000" class="arrondie">
+    </div>
+</section>
+
+<footer>
+    ERA 2026 — Fashion Vision
+</footer>
+
+</body>
+</html>
+
+</html>
+
+</div>
+
+<!-- MON ART -->
+
+<div id="art" style="display:none">
+
+<h1>Mon art : la mode</h1>
+
+<img src="cocochanel.webp" width="350">
+
+<p>
+"La mode est architecture : c’est une question de proportions."
+</p>
+
+<p>Pour moi, la mode est bien plus qu’une façon de s’habiller : c’est un art. Comme la peinture ou la musique, elle permet d’exprimer une émotion, une identité, une vision du monde. Chaque tenue raconte une histoire. Les couleurs, les matières, les formes deviennent des mots silencieux qui parlent avant même que l’on ouvre la bouche.
+
+S’habiller, ce n’est pas seulement suivre une tendance, c’est créer. C’est oser associer, transformer, inventer. La mode donne la liberté d’être soi-même, sans filtre. Elle permet de montrer sa personnalité, son humeur, sa force ou sa douceur.
+
+Pour se démarquer, il faut accepter d’être différent. La différence n’est pas une faiblesse, c’est une signature. Dans un monde où beaucoup cherchent à ressembler aux autres, choisir d’être unique est un acte de courage. C’est cette singularité qui rend inoubliable.
+
+Être inoubliable, ce n’est pas être parfait. C’est être authentique. La mode devient alors un moyen d’affirmer qui l’on est vraiment, sans avoir peur du regard des autres. Parce qu’au fond, le vrai style ne suit pas la foule : il la devance.</p>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Mode - Coco Chanel</title>
+</head>
+
+<body>
+
+<h1>Coco Chanel et la mode</h1>
+
+<h2>Interview de Coco Chanel</h2>
+
+<audio controls>
+    <source src="interviewcocochanel.mp3" type="audio/mpeg">
+    Votre navigateur ne supporte pas l'audio.
+</audio>
+
+<br><br>
+
+<div id="infos">
+    <h3>Ses films incontournables</h3>
+    <ul>
+        <li>
+            <a href="https://www.vogue.fr/culture/article/coco-chanel-films-series-documentaires-mode">
+            les 5 films a voir sur Coco Chanel
+            </a>
+        </li>
+    </ul>
+</div>
+
+<br/>
+<hr>
+
+<div id="infos">
+    <h3>D'autres créateurs connus</h3>
+    <ul>
+        <li>
+            <a href="https://fashionunited.fr/tags/paco-rabanne">
+            L'histoire de Paco Rabanne
+            </a>
+        </li>
+        <li>
+            <a href="https://fashionunited.fr/actualite/mode/ce-qu-il-faut-savoir-sur-the-row/2022030329117">
+            Ce qu'il faut savoir sur "The Row"
+            </a>
+        </li>
+    </ul>
+</div>
+
+</body>
+</html>
+
+</div>
+
+<!-- MA VIE -->
+
+<div id="vie" style="display:none">
+
+<h1>Ma vie</h1>
+<video src="bx.mp4" controls width="600"></video>
+
+<p> Cette vidéo est un vlog tourné à Bruxelles, un moment simple mais rempli de souvenirs incroyables. On y découvre la ville, ses rues, son ambiance, ses rires partagés et tous ces petits instants qui rendent une journée inoubliable.
+
+Ce vlog montre surtout qu’il faut vivre pleinement, croquer la vie à pleines dents et profiter de chaque instant. Découvrir de nouveaux endroits, essayer de nouvelles choses, rire sans raison, marcher sans vraiment savoir où l’on va… tout prend une saveur particulière quand on est entouré de ses amis.
+
+Parce qu’au final, ce ne sont pas seulement les lieux qui comptent, mais les personnes avec qui on les découvre. Vivre, explorer, partager et créer des souvenirs ensemble, c’est ça le plus important.
+
+
+</p>
+<video src="cheval.mp4" controls width="500"></video>
+<p>Je fais du cheval et c’est toujours un moment qui me remplit de joie. 🐎
+J’adore la sensation de liberté quand je suis en selle, le lien avec le cheval et le plaisir de partager ces instants. Chaque sortie est une petite aventure qui me donne le sourire et me fait me sentir vivante.
+
+C’est une activité qui me passionne et qui m’apporte énormément de bonheur, alors je suis heureux de pouvoir partager ça ici avec vous ! </p>
+<video src="newyork.mp4" controls width="500"></video>
+<p> Cet été, j’ai eu la chance de découvrir New York et d’en faire un vlog rempli de souvenirs. 🗽
+Entre les rues animées, les grands immeubles et l’énergie incroyable de la ville, chaque moment était une vraie aventure. J’ai adoré me balader, découvrir de nouveaux endroits et simplement profiter de l’ambiance unique de la ville.
+
+Ce vlog me rappelle tous ces moments géniaux, et je suis super content de pouvoir les partager ici avec vous ! ✨
+</p>
+</div>
+
+<!-- PHILOSOPHIE -->
+
+<div id="philosophie" style="display:none">
+
+<h1>Ma philosophie</h1>
+
+<p>
+Un jour seulement, le « pourquoi » s'élève et tout commence dans cette lassitude teintée d'étonnement. « Commence », ceci est important. La lassitude est à la fin des actes d'une vie machinale, mais elle inaugure en même temps le mouvement de la conscience. Elle l'éveille et elle provoque la suite. La suite, c'est le retour inconscient dans la chaîne, ou c'est l'éveil définitif. Au bout de l'éveil vient, avec le temps, la conséquence : suicide ou rétablissement. En soi, la lassitude a quelque chose d'écœurant. Ici, je dois conclure qu'elle est bonne. Car tout commence par la conscience et rien ne vaut que par elle. Ces remarques n'ont rien d'original. Mais elles sont évidentes : cela suffit pour un temps, à l'occasion d'une reconnaissance sommaire dans les origines de l'absurde. Le simple « souci » est à l'origine de tout
+</p>
+
+<p><em>Le mythe de Sisyphe de Albert Camus</em></p>
+
+<img src="citation.png" width="600">
+
+<div class="nuage">
+<img src="picasso.jpg" width="500" >
+</div>
+<p>
+L’art est quelque chose qui me passionne profondément. J’aime bien sûr regarder les œuvres, mais ce qui me fascine encore plus, c’est d’essayer de comprendre ce que l’artiste a voulu transmettre à travers elles. J’aime observer chaque détail, analyser les couleurs, les formes et imaginer le message ou l’émotion que l’auteur a voulu partager. Comprendre l’histoire d’une œuvre, savoir comment elle a été créée, dans quel contexte et par qui, rend l’expérience encore plus riche. Par exemple, les œuvres de Pablo Picasso comme The Weeping Woman me poussent à réfléchir non seulement au style de l’artiste, mais aussi à la relation entre l’art et la vie personnelle de celui qui le crée. Je trouve intéressant, mais parfois aussi tragique, de voir que certains artistes très célèbres sont admirés pour leur talent alors que des comportements difficiles ou discutables peuvent se cacher derrière leur histoire. Cela montre que l’art peut être à la fois magnifique et complexe. J’aime aussi découvrir des artistes comme Frida Kahlo, dont les peintures racontent souvent leur propre vécu et leurs émotions. Pour moi, regarder une peinture ne consiste pas seulement à la voir : c’est essayer de lire à travers elle, de comprendre l’histoire, les sentiments et le message que l’artiste a voulu laisser au monde. 🎨
+Pour moi certaines oeuvres qu'importe qu'elles soient, peinture,mode,danse dénonce parfois des situations ou permettent à celles et ceux qui la pratique, de s'exprimer librement sans forcèment le verbaliser. Je trouve cela plus touchant que de simples mots.
+
+
+</p>
+
+</div>
+<p>
+<a href="../index.html">Retour à l'accueil</a>
+</p>
+</body>
+</html>
