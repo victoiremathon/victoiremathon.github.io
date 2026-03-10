@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<title> Site de Victoire  </title>
+	
+	<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+	<div id="entete-de-page"> 
+		<p> Site de Victoire  <br/> </p>
+	</div> 
+	
+	<table id="bloc-menu" border="1">
+	<tr>
+<th><a href="index.html"> Accueil </a></th>
+		<th><a href="productions.html">Productions scolaires</a></th>
+		<th><a href="passions.html">Mes passions</a></th>
+		<th><a href="videos.html">Mes vidéos</a></th>
+		<th><a href="monsitedereve/index.html">Mon site de rêve</a></th>
+		
+		
+	</tr>
+	</table> <br/> 
+	
+	<div class="presentation">
+  <img src="avatar.png" alt="ceci est mon avatar" class="arrondie">
+
+  <div class="texte-presentation">
+    <h2>Je me présente...</h2>
+   
+    <p>Je m’appelle Victoire Mathon, j’ai 15 ans et je suis une personne curieuse, ambitieuse et passionnée par de nombreux domaines. J’aime particulièrement l’équitation et la mode, qui me permettent d’exprimer à la fois ma sensibilité et ma créativité. Très intéressée par les études, je me passionne pour le droit et la médecine, notamment la chirurgie et la médecine légale. Le métier d’avocate, que ce soit dans le droit des affaires ou dans la défense des enfants, m’attire également beaucoup. J’aime aussi la philosophie, car elle m’aide à réfléchir, à comprendre le monde et à développer mon esprit critique. Même si je ne sais pas encore exactement quel métier je souhaite exercer plus tard, je suis certaine de vouloir voyager, découvrir de nouvelles cultures et, surtout, aider les autres à travers mon futur engagement professionnel.</p>
+			  </div>
+</div></p>
+			  </div>
+</div>
+			<!--"C:\Users\victo\Downloads\Musique libre de droit sans parole pour montage vidéo YouTube (1).mp3" -->
+
+<div>
+
+<audio  id="zic"src="music.mp3"></audio>
+<!--on nomme les boutons et leur statut -->
+<div>
+<a href="javascript:void(0)" onclick="changeState(0)" class="bouton hover">PLAY</a>
+<a href="javascript:void(0)" onclick="changeState(1)" class="bouton">PAUSE</a>
+<a href="javascript:void(0)" onclick="changeState(2)" class="bouton active">STOP</a>
+</div>
+<!--on écrit les variable du script -->
+<script>
+<!--on attribue valeur et fonction de chaque bouton -->
+function changeState(x){
+let boutons = document.querySelectorAll(".bouton");
+let audio = document.querySelector("#zic");
+for(let i =0; i<boutons.length; i++){
+boutons[i].classList.remove("active");
+}
+boutons[x].classList.add("active");
+if(x == 0){
+audio.play();
+}
+if(x == 1){
+audio.pause();
+}
+if(x == 2){
+audio.pause();
+audio.currentTime = 0;
+}
+}
+</script></div>
+		<hr>
+		<div id="infos">
+			<h3> A lire aussi: </h3>
+			<ul>
+				<li> <a href="passions.html">Mes passions</a> </li>
+				<li><a href="https://www.equitalyon.com/fr/"target="_blank">Equita Lyon 2025</a> </li>
+			</ul>
+		</div>
+	</div> <br/> 
+	
+	<div id="pied-de-page">
+		<p> Projet SNT - Dernière mise à jour : 01/03/2026 <br/>
+		Les textes et images utilisés n'engagent que son auteur : </p>
+	</div> <br/> 
+
+</body>
+
+</html>
